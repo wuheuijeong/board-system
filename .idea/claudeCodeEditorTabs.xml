@@ -1,20 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ClaudeCodeEditorTabs">
-    <option name="activeSessionId" value="2ee412ff-d95e-4b75-84d3-e4e8da2696f5" />
+    <option name="activeSessionId" value="6ae1eea9-3d6b-45ad-a96a-4efb15b76f6b" />
     <option name="openSessionIds">
       <list>
         <option value="2ee412ff-d95e-4b75-84d3-e4e8da2696f5" />
+        <option value="6ae1eea9-3d6b-45ad-a96a-4efb15b76f6b" />
       </list>
     </option>
     <option name="sessionPaths">
       <map>
         <entry key="2ee412ff-d95e-4b75-84d3-e4e8da2696f5" value="/sessions/6b2e3cd3-12d7-4620-9631-769aefb4a051" />
+        <entry key="6ae1eea9-3d6b-45ad-a96a-4efb15b76f6b" value="/sessions/6b2e3cd3-12d7-4620-9631-769aefb4a051" />
       </map>
     </option>
     <option name="sessionTitles">
       <map>
         <entry key="2ee412ff-d95e-4b75-84d3-e4e8da2696f5" value="빌드 불가 원인 분석하기 -&gt; 수정은 금지" />
+        <entry key="6ae1eea9-3d6b-45ad-a96a-4efb15b76f6b" value="빌드 불가 원인 분석하기 -&gt; 수정은 금지" />
       </map>
     </option>
   </component>
